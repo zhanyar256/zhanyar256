@@ -29,7 +29,7 @@ namespace Zhanyar\Portfolio;
 class DeveloperProfile
 {
     public string $name     = "Zhanyar Fadhil";
-    public array  $handles  = ["zhanyar256", "e.713e"];
+    public array  $handles  = ["zhanyar256", "e.713e", "e.256e"];
     public string $location = "Erbil, Kurdistan Region";
     public string $role     = "Full-Stack Web & Mobile Developer (Backend Specialist)";
     public string $academic = "4th-Year Computer Department Student @ Paimangay Kany";
